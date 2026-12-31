@@ -1,9 +1,9 @@
 # BÀI LÀM PHA 2 – HACKATHON 01
 
 - **Mã đề:** 05
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
+- **Họ tên:HÀ GIA THÁI**
+- **Lớp:CNTT2**
+- **Link repository:https://github.com/thaibbi6789-dot/HN-K26-CNTT2_GDWEB_H01/blob/main/starter-kit-De05/bai_lam_pha2.md**
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
 
