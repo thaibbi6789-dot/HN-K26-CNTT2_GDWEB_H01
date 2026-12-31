@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Đăng ký học – CodeNhí</title>
+    <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, liên kết css/style.css -->
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html">CodeNhí</a>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="index.html#khoa-hoc">Khóa học</a></li>
+            <li><a href="index.html#hoc-phi">Học phí</a></li>
+            <li><a href="dang-ky.html">Đăng ký</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-cta" href="dang-ky.html">Học thử miễn phí</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <h1>Đăng ký học</h1>
+      <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action cho form -->
+      <form class="register-form" method="post" action="xac-nhan.html">
+        <p>
+          <label for="ho-ten">Tên phụ huynh</label>
+          <input
+            type="text"
+            id="ho-ten"
+            name="ho_ten"
+            required
+            maxlength="50"
+          />
+        </p>
+        <p>
+          <label for="so-dien-thoai">Số điện thoại</label>
+          <input
+            type="tel"
+            id="dien-thoai"
+            name="dien_thoai"
+            required
+            pattern
+            0[0-9]{9}
+          />
+          <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô dien_thoai -->
+        </p>
+        <p>
+          <label for="ngay-sinh">Ngày sinh của bé</label>
+          <input type="date" id="ngay-sinh" name="ngay_sinh" required />
+        </p>
+        <p>
+          <label for="">Khóa học</label>
+          <input type="tel" id="khoa-hoc-chon" name="khoa_hoc" />
+          <select id="khoa-hoc-chon" name="khoa_hoc">
+            <option value="scratch">-- Scratch cơ bản --</option>
+            <option value="python">-- Python cho trẻ --</option>
+            <option value="robotics">-- Robotics --</option>
+            <!-- HOAN_THIEN (Mục 4.3): điền for, thêm required cho select và 3 option -->
+          </select>
+        </p>
+        <p>
+          <label for="">Tuổi của bé</label>
+          <input type="number" id="tuoi" name="tuoi" min="7" max="14" />
+          <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô tuoi -->
+        </p>
+        <p>
+          Hình thức:
+          <label for="hinh-thuc-online,hinh-thuc-ket-hop"
+            >Hình thức online,Kết hợp</label
+          >
+          <input
+            type="radio"
+            id="hinh-thuc-online,hinh-thuc-ket-hop"
+            name="hinh_thuc"
+            value="online,ket-hop"
+            checked
+          />
+          <!-- HOAN_THIEN (Mục 4.3): radio Online, Kết hợp -->
+        </p>
+        <p>
+          Quan tâm:
+          <input
+            type="checkbox"
+            id="quan-tam-hoc-thu"
+            name="quan_tam"
+            value="hoc-thu"
+          />
+          <label for="quan-tam-hoc-thu">Học thử</label>
+          <input
+            type="checkbox"
+            id="quan-tam-hoc-bong"
+            name="quan_tam"
+            value="hoc-bong"
+          />
+          <label for="quan-tam-hoc-bong">Học bổng</label>
+        </p>
+        <p>
+          <label for="">Ghi chú</label>
+          <textarea
+            id="ghi-chu"
+            name="ghi_chu"
+            rows="4"
+            maxlength="200"
+          ></textarea>
+          <!-- HOAN_THIEN (Mục 4.3): điền for, thêm maxlength="200" cho textarea -->
+        </p>
+        <p>
+          <button type="submit">Gửi đăng ký</button>
+          <!-- HOAN_THIEN (Mục 4.3): nút gửi -->
+        </p>
+      </form>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>CodeNhí – 9 Duy Tân, Hà Nội</p>
+        <p>
+          <a
+            href="https://www.facebook.com/codenhi.demo"
+            target="_blank"
+            rel="noopener"
+            >Facebook CodeNhí</a
+          >
+        </p>
+        <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+        <form class="newsletter" method="post" action="dang-ky-tin.html">
+          <label for="email-tin">Nhận ưu đãi qua email</label>
+          <input
+            type="email"
+            id="email-tin"
+            name="email"
+            placeholder="email@vidu.com"
+          />
+          <button type="submit">Đăng ký</button>
+        </form>
+      </div>
+    </footer>
+  </body>
+</html>
